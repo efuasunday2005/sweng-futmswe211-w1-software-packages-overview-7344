@@ -34,4 +34,4 @@ specialized software is designed for one specific task eg capcut is designed for
 ## examples from my device 
 calculator and wPS office are general purpose software because they can be used in many subjects and tasks and the Bible app are specialized software because each one is made for a specific purpose 
 
-lollolllllllll,,m. h
+
