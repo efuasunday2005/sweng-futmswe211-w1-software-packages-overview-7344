@@ -9,13 +9,14 @@ Name: precious Omohkhefua Sunday
 - RAM: 4GB
 
 ## Installed applications
-- application - developer - type -purpose 
-- calculator - itel/Google - general purpose - basic calculations 
-- Whatsapp - meta - genera purpose - messaging and communication 
-- capcut - ByteDance - specialized - video editing 
-- Bible app - YouVersion - specialised - reading the Bible
-- chatGPT - openAI - specialized - AI assistance
-
+| application | developer | type |purpose |
+| --- | --- | --- | --- |
+| calculator | itel/Google | general purpose | basic calculations |
+| Whatsapp | meta | genera purpose | messaging and communication |
+| capcut | ByteDance | specialized | video editing | 
+| Bible app | YouVersion | specialised | reading the Bible |
+| chatGPT | openAI | specialized | AI assistance |
+||
   ## folder structure
   - exercise _1/
      - Lab01_Document.docx
